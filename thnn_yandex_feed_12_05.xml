@@ -1,0 +1,1015 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-05-11 10:43">
+  <shop>
+    <name>Техно Юнион+</name>
+    <company>Техно Юнион+</company>
+    <url>https://thnn.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="2099755256">Главная</category>
+      <category id="2861829246" parentId="2099755256">Каталог</category>
+      <category id="818627671" parentId="2861829246">Мультилифт</category>
+      <category id="3831212075" parentId="2861829246">Ломовоз</category>
+      <category id="3781854125" parentId="2861829246">Прицеп-бункеровоз</category>
+      <category id="3219231656" parentId="2861829246">Кран-манипулятор</category>
+      <category id="325398719" parentId="2861829246">Прицепная техника</category>
+      <category id="4209174506" parentId="325398719">Ломовозные прицепы</category>
+      <category id="2451154287" parentId="2861829246">Изотермический фургон</category>
+      <category id="2018430849" parentId="2861829246">Комплектующие</category>
+      <category id="1367234193" parentId="2018430849">Грейферный захват</category>
+      <category id="1631294700" parentId="2861829246">Бортовая платформа</category>
+      <category id="1734499111" parentId="2861829246">FAW Самосвал</category>
+      <category id="3140297491" parentId="2861829246">FAW тягач</category>
+    </categories>
+    <offers>
+      <offer id="2458507824" available="true">
+        <url>https://thnn.ru/products/multilift-faw-ca3252-6x6?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>14600000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>818627671</categoryId>
+        <typePrefix>Мультилифт</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1501/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1502/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1503/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1504/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1505/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Мультилифт FAW CA3252 6x6</model>
+        <name>Мультилифт FAW CA3252 6x6</name>
+        <description>Мультилифт FAW CA3252 6x6. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Мультилифт</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="22646529" available="true">
+        <url>https://thnn.ru/products/lomovoz-faw-ca3250-6x4-tn-x2?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>14900000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3831212075</categoryId>
+        <typePrefix>Ломовоз</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1376/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1377/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1378/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1379/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Ломовоз FAW CA3250 6x4</model>
+        <name>Ломовоз FAW CA3250 6x4</name>
+        <description>Ломовоз FAW CA3250 6x4. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Ломовоз</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="2596838077" available="true">
+        <url>https://thnn.ru/products/pricep_mult_899030?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>4700000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3781854125</categoryId>
+        <typePrefix>Прицеп-бункеровоз</typePrefix>
+        <picture>https://thnn.ru/system/product_image/774/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/775/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/781/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/782/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/783/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/776/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/780/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/777/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/778/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/779/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/784/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Прицеп-бункеровоз TH-P30 (89MT30)</model>
+        <name>Прицеп-бункеровоз TH-P30 (89MT30)</name>
+        <description>Прицеп-бункеровоз TH-P30 (899030, 89903A, 89MT30, 89МТ30) . Техно Юнион. Технические характеристики и особенности.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Прицеп-бункеровоз</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="910347028" available="true">
+        <url>https://thnn.ru/products/multilift-Shacman-X3000-6x4?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>14940000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>818627671</categoryId>
+        <typePrefix>Мультилифт</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1515/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1513/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1514/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1433/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1434/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1435/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1390/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1391/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1392/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Мультилифт SHACMAN 6x4</model>
+        <name>Мультилифт SHACMAN 6x4</name>
+        <description>мультилифт SHACMAN X3000 6x4 модели ТН-S31 Крюковой погрузчик Велмаш ВК T20-6000 от Техно Юнион</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">Мультилифт</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="1381433656" available="true">
+        <url>https://thnn.ru/products/multilift-tn-13?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>11060000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>818627671</categoryId>
+        <typePrefix>Мультилифт</typePrefix>
+        <picture>https://thnn.ru/system/product_image/705/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/706/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/707/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/708/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/709/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/710/main_image.JPG</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Мультилифт КАМАЗ 6520</model>
+        <name>Мультилифт КАМАЗ 6520</name>
+        <description>Мультилифт КАМАЗ 6520. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Мультилифт</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="2293251559" available="true">
+        <url>https://thnn.ru/products/multilift-faw-8x4?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>12500000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>818627671</categoryId>
+        <typePrefix>Мультилифт</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1364/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1365/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1366/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1428/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1429/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1430/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1367/main_image.JPG</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Мультилифт FAW CA3310 8x4</model>
+        <name>Мультилифт FAW CA3310 8x4</name>
+        <description>Мультилифт FAW CA3310 8x4 модели ТН-W1. Технические характеристики, опции и описание.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Мультилифт</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="250488029" available="true">
+        <url>https://thnn.ru/products/lomovoz-tn-45?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>12800000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3831212075</categoryId>
+        <typePrefix>Ломовоз</typePrefix>
+        <picture>https://thnn.ru/system/product_image/679/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/680/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/681/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/682/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/686/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/687/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/688/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/678/main_image.JPG</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Ломовоз МАЗ-6312C9</model>
+        <name>Ломовоз МАЗ-6312C9</name>
+        <description>Купить ломовоз МАЗ-6312С9. по выгодной цене от производителя. Индивидуальные условия, доставка по россии +7 (495) 565-38-05. Технические характеристики, опции и описание.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Ломовоз</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="1786443300" available="true">
+        <url>https://thnn.ru/products/multilift-tn-16?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>10875000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>818627671</categoryId>
+        <typePrefix>Мультилифт</typePrefix>
+        <picture>https://thnn.ru/system/product_image/716/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/717/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/718/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/719/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/720/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/721/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/722/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/723/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/724/main_image.JPG</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Мультилифт МАЗ-631228</model>
+        <name>Мультилифт МАЗ-631228</name>
+        <description>Автомобиль-мультилифт МАЗ 6312С9 модели ТН-16. Технические характеристики, опции и описание.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Мультилифт</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="4275896261" available="true">
+        <url>https://thnn.ru/products/bortovoy-faw-s-kmu-ca3250?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>14350000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3219231656</categoryId>
+        <typePrefix>Кран-манипулятор</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1421/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1422/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1423/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1424/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1425/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1414/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1415/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1416/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Бортовой с КМУ FAW CA3250 6x4</model>
+        <name>Бортовой с КМУ FAW CA3250 6x4</name>
+        <description>Бортовой грузовой автомобиль FAW 3250 с крано-манипуляторной установкой (КМУ) от Техно Юнион для универсальных погрузочно-разгрузочных работ</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">Кран-манипулятор</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="3821867915" available="true">
+        <url>https://thnn.ru/products/pricep_lomovoz_TH-P30_89MT30-samosvalniy?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>3287000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4209174506</categoryId>
+        <typePrefix>Ломовозные прицепы</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1017/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1018/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1019/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1020/main_image.JPG</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Прицеп ломовоз TH-P30 самосвальный (89MT30)</model>
+        <name>Прицеп ломовоз TH-P30 самосвальный (89MT30)</name>
+        <description>Самосвальный кузов ломовоза TH-P30 выполнен по технологии Half-pipe, обеспечивающей повышенную прочность за счет применения меньшего числа сварных швов на панелях кузова. Черный</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Ломовозные прицепы</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="1118172613" available="true">
+        <url>https://thnn.ru/products/multilift-Shacman-X3000-8x4?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>13990000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>818627671</categoryId>
+        <typePrefix>Мультилифт</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1532/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1533/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1534/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1393/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1395/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1396/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Мультилифт SHACMAN 8x4</model>
+        <name>Мультилифт SHACMAN 8x4</name>
+        <description>Автомобиль мультилифт-бункеровоз на шасси SHACMAN X3000 8×4 с крюковым погрузчиком ВЕЛМАШ ВК T26-6310 предназначен для погрузки, перевозки и разгрузки тяжёлых сменных контейнеров.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Мультилифт</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="610839608" available="true">
+        <url>https://thnn.ru/products/izotermicheskiy_furgon_faw_tiger?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>5900000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2451154287</categoryId>
+        <typePrefix>Изотермический фургон</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1610/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1611/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1612/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1613/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1614/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1615/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1616/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1617/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1618/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1619/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1620/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1621/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1622/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Изотермический фургон FAW Tiger 6G 12 4x2</model>
+        <name>Изотермический фургон FAW Tiger 6G 12 4x2</name>
+        <description>Изотермический фургон FAW Tiger 6G 12 4x2 - коммерческий грузовой автомобиль с термоизоляционным кузовом на базе шасси FAW, предназначенный для сохранения температуры перевозимых грузов.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Изотермический фургон</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="856039499" available="true">
+        <url>https://thnn.ru/products/greifer-tn-25?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>330000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1367234193</categoryId>
+        <typePrefix>Грейферный захват</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1189/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1190/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1193/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1191/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1192/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Грейфер TN-25</model>
+        <name>Грейфер TN-25</name>
+        <description>Грейфер TN-25. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Грейферный захват</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="1920292432" available="true">
+        <url>https://thnn.ru/products/bortovoy-faw-ca3310-8x4?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>11580000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1631294700</categoryId>
+        <typePrefix>Бортовая платформа</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1407/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1408/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1409/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1410/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1411/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1412/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1413/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Бортовой FAW CA3310 8x4</model>
+        <name>Бортовой FAW CA3310 8x4</name>
+        <description>FAW CA3310 8×4 бортовой с КМУ- спецтехника с высокой грузоподъемностью и прочной платформой для транспортировки строительных материалов, оборудования и универсальных грузов.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Бортовая платформа</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="670034907" available="true">
+        <url>https://thnn.ru/products/samosval-faw-ca3310-8x4-asfalt?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>9300000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1734499111</categoryId>
+        <typePrefix>FAW Самосвал</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1702/main_78bcc4e7-bee0-4e4f-856b-ef95bbd3c588.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1703/main_392b3c80-77ad-4540-9b5a-38f885f740cb.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1704/main_85206c0e-0e1a-4bb2-a287-c0f510fc9021.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1705/main_8855f953-4111-4433-b28d-feaf0ba6df07.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1706/main_260efb89-515a-4dcd-9806-a6b25d056b46.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1707/main_670ff901-3499-4dee-8799-3b644d8030f8.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1708/main_b149ddfc-e954-42e8-b120-63cab79b3846.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1709/main_029602f6-c2e2-4ed3-b68a-9edfc4c1c975.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1710/main_d83391ad-3b8a-402d-98e0-096a380e7d73.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1711/main_ba12cacb-1608-42a5-9994-5e2447355f10.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Самосвал FAW CA3310 8x4 (под асфальтоукладчик)</model>
+        <name>Самосвал FAW CA3310 8x4 (под асфальтоукладчик)</name>
+        <description>Самосвал FAW CA3310 8x4 (под асфальтоукладчик). Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">FAW Самосвал</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="4270109810" available="true">
+        <url>https://thnn.ru/products/lomovoz-faw-ca3310-8x4-tn-w2?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>14000000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3831212075</categoryId>
+        <typePrefix>Ломовоз</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1492/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1491/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1493/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1380/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1381/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1382/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1383/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Ломовоз FAW CA3310 8x4</model>
+        <name>Ломовоз FAW CA3310 8x4</name>
+        <description>Ломовоз FAW CA3310 8x4. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Ломовоз</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="3995914" available="true">
+        <url>https://thnn.ru/products/lomovoz-Shacman-X3000-6x4?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>16840000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3831212075</categoryId>
+        <typePrefix>Ломовоз</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1603/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1500/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1602/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1605/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1497/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1604/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1498/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1601/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1499/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1712/main_d9d9b58c-cfba-4d38-b905-97df333122e8.png</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Ломовоз SHACMAN X3000 6x4</model>
+        <name>Ломовоз SHACMAN X3000 6x4</name>
+        <description>Ломовоз SHACMAN X3000 6x4. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Ломовоз</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="1169638014" available="true">
+        <url>https://thnn.ru/products/samosval-faw-ca3252-6x6?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>7500000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1734499111</categoryId>
+        <typePrefix>FAW Самосвал</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1672/main_image.png</picture>
+        <picture>https://thnn.ru/system/product_image/1673/main_image.png</picture>
+        <picture>https://thnn.ru/system/product_image/1674/main_image.png</picture>
+        <picture>https://thnn.ru/system/product_image/1675/main_image.png</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Самосвал FAW J6 СА3252</model>
+        <name>Самосвал FAW J6 СА3252</name>
+        <description>Самосвал FAW J6 СА3252. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">FAW Самосвал</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="3214682271" available="true">
+        <url>https://thnn.ru/products/shtorniy-fotons120?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>6200000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1631294700</categoryId>
+        <typePrefix>Бортовая платформа</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1482/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1483/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1484/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1485/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1486/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Шторный фургон FOTON S120 4x2</model>
+        <name>Шторный фургон FOTON S120 4x2</name>
+        <description>Шторный FOTON S120 4x2. коммерческий автомобиль с грузоподъемностью около 7,5 т и длинной платформой до 8,2 м для надстроек с тентом и шторным механизмом.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Бортовая платформа</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="3618260528" available="true">
+        <url>https://thnn.ru/products/multilift-howo-t5g-8x4-tn-k1?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>15400000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>818627671</categoryId>
+        <typePrefix>Мультилифт</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1509/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1510/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1511/main_image.JPG</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Мультилифт HOWO T5G 8x4</model>
+        <name>Мультилифт HOWO T5G 8x4</name>
+        <description>Мультилифт HOWO T5G 8×4 с системой TN-K1 для быстрой смены контейнеров и платформ. Универсальный.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Мультилифт</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="2519801622" available="true">
+        <url>https://thnn.ru/products/storniy_furgon_faw_tiger_4x2?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>5500000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1631294700</categoryId>
+        <typePrefix>Бортовая платформа</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1606/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1607/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1608/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1609/main_image.JPG</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Шторный фургон FAW Tiger 6G 12 4x2</model>
+        <name>Шторный фургон FAW Tiger 6G 12 4x2</name>
+        <description>Шторный фургон FAW Tiger 6G 12 4x2.Технические характеристики, опции и описание.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Бортовая платформа</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="628501855" available="true">
+        <url>https://thnn.ru/products/multilift-sitrak-c7h-6x4?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>16690000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>818627671</categoryId>
+        <typePrefix>Мультилифт</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1561/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1562/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1563/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1564/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1565/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1566/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1567/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1568/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1569/main_image.JPG</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Мультилифт SITRAK C7H 6x4</model>
+        <name>Мультилифт SITRAK C7H 6x4</name>
+        <description>Мультилифт SITRAK C7H 6x4 модели ТН-J1 — универсальное решение для быстрой смены контейнеров и надстроек.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Мультилифт</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="916651385" available="true">
+        <url>https://thnn.ru/products/lomovoz-shacman-x300-8x4-38?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>17000000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3831212075</categoryId>
+        <typePrefix>Ломовоз</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1525/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1526/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1527/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1528/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1529/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1530/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1531/main_image.JPG</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Ломовоз SHACMAN X3000 8x4</model>
+        <name>Ломовоз SHACMAN X3000 8x4</name>
+        <description>Ломовоз SHACMAN X3000 8x4. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Ломовоз</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="108039977" available="true">
+        <url>https://thnn.ru/products/lomovoz-tn-26?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>12485000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3831212075</categoryId>
+        <typePrefix>Ломовоз</typePrefix>
+        <picture>https://thnn.ru/system/product_image/656/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/657/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/658/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/659/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/660/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Ломовоз МАЗ-6312C5</model>
+        <name>Ломовоз МАЗ-6312C5</name>
+        <description>Купить ломовоз МАЗ-6312С5 по выгодной цене от производителя. Индивидуальные условия, доставка по России +7 (495) 565-38-05. Технические характеристики, опции и описание.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Ломовоз</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="262306790" available="true">
+        <url>https://thnn.ru/products/bortovoi-gruzovik-faw-tiger-6g-s-kmu-hktc?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>8800000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3219231656</categoryId>
+        <typePrefix>Кран-манипулятор</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1693/main_04479c8a-1a77-4956-9a17-5bf4977a2679.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1694/main_a1b59b2c-05c2-482a-ac43-2e18db8e5016.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1695/main_132720e8-7b50-4933-a756-623328d2a7c3.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1696/main_31ddaf18-93ad-4cf5-8475-e3f608100872.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1697/main_1079d346-02c3-4d71-bb0d-45933c1afeed.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1698/main_3ffa0db7-33c1-443b-9a81-4363fc500354.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1699/main_4a6f938a-008d-4e29-a7d3-2055be260160.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1700/main_93f95418-6b86-49f1-a1c8-2bd127fef805.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1701/main_7b3f1640-701b-46a3-86f2-25ab0a391ee2.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Бортовой грузовик FAW Tiger 6G с КМУ HKTC</model>
+        <name>Бортовой грузовик FAW Tiger 6G с КМУ HKTC</name>
+        <description>Бортовой грузовик FAW Tiger 6G с КМУ HKTC. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Кран-манипулятор</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="418665009" available="true">
+        <url>https://thnn.ru/products/multilift-kmu-Shacman-X3000-6x4?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>18900000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>818627671</categoryId>
+        <typePrefix>Мультилифт</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1578/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1579/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1580/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1581/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1582/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Мультилифт с КМУ SHACMAN X3000 6x4</model>
+        <name>Мультилифт с КМУ SHACMAN X3000 6x4</name>
+        <description>Автомобиль-мультилифт SHACMAN X3000 8×4 с крюковым погрузчиком ВЕЛМАШ ВК T26-6310 для быстрой смены и транспортировки контейнеров, спецкузовов и грузов до 26 т.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">Мультилифт</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="1732846504" available="true">
+        <url>https://thnn.ru/products/sedelny_faw_j6p_4x2?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>6000000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3140297491</categoryId>
+        <typePrefix>FAW тягач</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1687/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1688/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1689/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1690/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1691/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1692/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Седельный тягач FAW J6P 4x2</model>
+        <name>Седельный тягач FAW J6P 4x2</name>
+        <description>Седельный тягач FAW J6P 4x2. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">FAW тягач</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="4211079963" available="true">
+        <url>https://thnn.ru/products/sedelny_faw_j7_6x2?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>9800000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3140297491</categoryId>
+        <typePrefix>FAW тягач</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1655/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1656/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1657/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1658/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1659/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1660/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Седельный тягач FAW J7 6x2</model>
+        <name>Седельный тягач FAW J7 6x2</name>
+        <description>Седельный тягач FAW J7 6x2. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">FAW тягач</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="2828451509" available="true">
+        <url>https://thnn.ru/products/lomovoz-tn-41?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>11550000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3831212075</categoryId>
+        <typePrefix>Ломовоз</typePrefix>
+        <picture>https://thnn.ru/system/product_image/645/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/640/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/641/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/646/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/647/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/648/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/649/main_image.JPG</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Ломовоз КАМАЗ 65115</model>
+        <name>Ломовоз КАМАЗ 65115</name>
+        <description>Купить ломовоз КАМАЗ 65115 по выгодной цене от производителя. Индивидуальные условия, доставка по россии +7 (495) 565-38-05. Технические характеристики, опции и описание.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">Ломовоз</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="2803727432" available="true">
+        <url>https://thnn.ru/products/sedelny_faw_j7_4x2_low?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>8700000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3140297491</categoryId>
+        <typePrefix>FAW тягач</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1639/main_image.jpeg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Седельный тягач FAW J7 4х2 низкорамный</model>
+        <name>Седельный тягач FAW J7 4х2 низкорамный</name>
+        <description>Седельный тягач FAW J7 4х2 низкорамный. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">FAW тягач</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="1313026806" available="true">
+        <url>https://thnn.ru/products/samosval-faw-ca3310-8x4_faw?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>8900000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1734499111</categoryId>
+        <typePrefix>FAW Самосвал</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1681/main_image.png</picture>
+        <picture>https://thnn.ru/system/product_image/1682/main_image.png</picture>
+        <picture>https://thnn.ru/system/product_image/1683/main_image.png</picture>
+        <picture>https://thnn.ru/system/product_image/1684/main_image.png</picture>
+        <picture>https://thnn.ru/system/product_image/1685/main_image.png</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Самосвал FAW J6 СА3310</model>
+        <name>Самосвал FAW J6 СА3310</name>
+        <description>Самосвал FAW J6 СА3310 8x4 - мощный грузовой автомобиль для тяжелых строительных и карьерных работ</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">FAW Самосвал</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="3632942643" available="true">
+        <url>https://thnn.ru/products/sedelny_faw_j7_6x4?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>9100000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3140297491</categoryId>
+        <typePrefix>FAW тягач</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1686/main_image.jpeg</picture>
+        <picture>https://thnn.ru/system/product_image/1637/main_image.jpeg</picture>
+        <picture>https://thnn.ru/system/product_image/1638/main_image.jpeg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Седельный тягач FAW J7 6х4</model>
+        <name>Седельный тягач FAW J7 6х4</name>
+        <description>Седельный тягач FAW J7 6х4. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Тип техники">FAW тягач</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="4064710745" available="true">
+        <url>https://thnn.ru/products/samosval-j6-sa3250-6%D1%854_n?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>6850000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1734499111</categoryId>
+        <typePrefix>FAW Самосвал</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1676/main_image.png</picture>
+        <picture>https://thnn.ru/system/product_image/1677/main_image.png</picture>
+        <picture>https://thnn.ru/system/product_image/1678/main_image.png</picture>
+        <picture>https://thnn.ru/system/product_image/1679/main_image.png</picture>
+        <picture>https://thnn.ru/system/product_image/1680/main_image.png</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Самосвал FAW J6 СА3250</model>
+        <name>Самосвал FAW J6 СА3250</name>
+        <description>Самосвал FAW J6 СА3250. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">FAW Самосвал</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="4205818334" available="true">
+        <url>https://thnn.ru/products/furgon-Shacman-X3000-6x4?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>12620000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1631294700</categoryId>
+        <typePrefix>Бортовая платформа</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1487/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1488/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1489/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1490/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Шторный фургон SHACMAN 6x4</model>
+        <name>Шторный фургон SHACMAN 6x4</name>
+        <description>Фургон на базе шасси SHACMAN X3000 6×4 — вместительный и надежный транспорт для закрытой перевозки грузов. Технические характеристики, опции и описание.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">Бортовая платформа</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="3108708953" available="true">
+        <url>https://thnn.ru/products/bortovoy-foton-est-m180?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>7820000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1631294700</categoryId>
+        <typePrefix>Бортовая платформа</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1592/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1593/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1594/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1595/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1596/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Бортовой Foton EST M 180</model>
+        <name>Бортовой Foton EST M 180</name>
+        <description>Бортовой Foton EST M 180. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">Бортовая платформа</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="4293695075" available="true">
+        <url>https://thnn.ru/products/bortovoy-fotons120?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>6204000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1631294700</categoryId>
+        <typePrefix>Бортовая платформа</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1475/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1476/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1477/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1478/main_image.JPG</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Бортовой FOTON S120</model>
+        <name>Бортовой FOTON S120</name>
+        <description>Бортовой FOTON S120. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">Бортовая платформа</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="4280086431" available="true">
+        <url>https://thnn.ru/products/furgon-jacn120?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>7490000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1631294700</categoryId>
+        <typePrefix>Бортовая платформа</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1583/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1584/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1585/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1586/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1587/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1588/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1589/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1590/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1591/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Шторный фургон JAC N120</model>
+        <name>Шторный фургон JAC N120</name>
+        <description>Шторный фургон JAC N120. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">Бортовая платформа</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="2729610206" available="true">
+        <url>https://thnn.ru/products/lomovoz-tn-26-20?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>13365000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3831212075</categoryId>
+        <typePrefix>Ломовоз</typePrefix>
+        <picture>https://thnn.ru/system/product_image/661/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/662/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/663/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/664/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Ломовоз МАЗ-631228</model>
+        <name>Ломовоз МАЗ-631228</name>
+        <description>Купить ломовоз МАЗ-631228 по выгодной цене от производителя. Индивидуальные условия, доставка по россии +7 (495) 565-38-05. Технические характеристики, опции и описание.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">Ломовоз</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="3692799588" available="true">
+        <url>https://thnn.ru/products/multilift-s-kmu-faw-ca3250-tn-x1-10?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>17250000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>818627671</categoryId>
+        <typePrefix>Мультилифт</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1397/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1398/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1399/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Мультилифт с КМУ FAW 6x4</model>
+        <name>Мультилифт с КМУ FAW 6x4</name>
+        <description>Автомобиль-мультилифт FAW CA3250 TN-X1-10 с крюковым погрузчиком для сменных контейнеров и спецкузовов.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">Мультилифт</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="4275693868" available="true">
+        <url>https://thnn.ru/products/multilift-sitrak-c7h-8x4?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>17700000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>818627671</categoryId>
+        <typePrefix>Мультилифт</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1570/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1571/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1572/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1573/main_image.JPG</picture>
+        <picture>https://thnn.ru/system/product_image/1574/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Мультилифт SITRAK C7H 8x4</model>
+        <name>Мультилифт SITRAK C7H 8x4</name>
+        <description>Мультилифт-автомобиль Sitrak C7H 8×4 2025 года с системой сменных контейнеров для погрузки, транспортировки и выгрузки грузов разного назначения.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">Мультилифт</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="3704433493" available="true">
+        <url>https://thnn.ru/products/multilift-howo-t5g-6x4?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>14610000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>818627671</categoryId>
+        <typePrefix>Мультилифт</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1506/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1507/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1508/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Мультилифт HOWO T5G 6x4</model>
+        <name>Мультилифт HOWO T5G 6x4</name>
+        <description>Мультилифт HOWO T5G 6×4 с системой сменных контейнеров для погрузки, транспортировки и выгрузки грузов.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">Мультилифт</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="2295176831" available="true">
+        <url>https://thnn.ru/products/greifer-glm-250?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>230000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1367234193</categoryId>
+        <typePrefix>Грейферный захват</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1048/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1049/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/178/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Грейфер ГЛМ-250</model>
+        <name>Грейфер ГЛМ-250</name>
+        <description>Грейфер ГЛМ-250. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">Грейферный захват</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="3806464608" available="true">
+        <url>https://thnn.ru/products/sedelny_faw_j6p_6x4?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>8350000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3140297491</categoryId>
+        <typePrefix>FAW тягач</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1642/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1643/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1644/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1645/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1646/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1647/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1648/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Седельный тягач FAW J6P 6x4</model>
+        <name>Седельный тягач FAW J6P 6x4</name>
+        <description>Седельный тягач FAW J6P 6x4. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">FAW тягач</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+      <offer id="3159020210" available="true">
+        <url>https://thnn.ru/products/sedelny_faw_j7_4x2?utm_source=yandex&amp;utm_medium=cpc&amp;utm_campaign=feed</url>
+        <price>8500000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3140297491</categoryId>
+        <typePrefix>FAW тягач</typePrefix>
+        <picture>https://thnn.ru/system/product_image/1649/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1650/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1651/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1652/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1653/main_image.jpg</picture>
+        <picture>https://thnn.ru/system/product_image/1654/main_image.jpg</picture>
+        <delivery>true</delivery>
+        <vendor>ТЕХНО ЮНИОН+</vendor>
+        <model>Седельный тягач FAW J7 4x2</model>
+        <name>Седельный тягач FAW J7 4x2</name>
+        <description>Седельный тягач FAW J7 4x2. Техника и оборудование для коммерческой эксплуатации. Подробные характеристики, комплектация и условия поставки уточняются у менеджера.</description>
+        <sales_notes>Безналичный расчет, лизинг, поставка по договору</sales_notes>
+        <param name="Толщина" unit="мм">4</param>
+        <param name="Тип техники">FAW тягач</param>
+        <param name="Производитель">ТЕХНО ЮНИОН+</param>
+        <param name="Назначение">Коммерческая спецтехника</param>
+      <param name="конверсия">заявка</param></offer>
+    </offers>
+  </shop>
+</yml_catalog>
